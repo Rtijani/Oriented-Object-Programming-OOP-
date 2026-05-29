@@ -13,9 +13,9 @@ class King(Baratheon, Lannister):
             """set eye color"""
             self.eyes = eyes
 
-    def set_hairs(self, hair):
+    def set_hairs(self, hairs):
             """set hair color"""
-            self.hair = hair
+            self.hairs = hairs
     
     def get_eyes(self):
             """return color of the eye"""
